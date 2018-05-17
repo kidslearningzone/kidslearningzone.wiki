@@ -1,0 +1,2 @@
+- https://celestia.space/
+- http://stellarium.org/
